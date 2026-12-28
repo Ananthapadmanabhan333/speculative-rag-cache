@@ -1,0 +1,28 @@
+{
+  "benchmark_date_utc": "2026-12-28T17:37:18Z",
+  "total_queries": 2000,
+  "iterations": 50,
+  "total_duration_seconds": 1.217,
+  "throughput_queries_per_sec": 1642.77,
+  "cache_performance": {
+    "exact_hits": 990,
+    "speculative_hits": 1000,
+    "cold_misses": 10,
+    "hit_ratio_percent": 99.5,
+    "evictions": 0
+  },
+  "latency_breakdown_ms": {
+    "cold_miss_mean_ms": 35.932,
+    "exact_hit_mean_ms": 0.005,
+    "speculative_hit_mean_ms": 0.828,
+    "overall_p50_ms": 0.641,
+    "overall_p90_ms": 0.865,
+    "overall_p95_ms": 0.922,
+    "overall_p99_ms": 1.875
+  },
+  "acceleration_factor": {
+    "exact_hit_speedup": "6843.5x",
+    "speculative_hit_speedup": "43.4x"
+  },
+  "sla_sub_10ms_cache_compliance_percent": 100.0
+}
