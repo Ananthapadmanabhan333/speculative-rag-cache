@@ -28,4 +28,4 @@ jobs:
           pytest -v --tb=short
       - name: Run benchmark verification
         run: |
-          python benchmarks/run_benchmark.py --queries 300
+          python benchmarks/run_benchmark.py --iterations 50
